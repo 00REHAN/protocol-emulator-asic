@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+The setup example adds two eight-bit inputs; the programmable engine is under development.
 
 ## How to test
 
-Explain how to use your project
+Run make -B from the test directory.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None required for the simulation example.
